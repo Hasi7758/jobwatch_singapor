@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1132 条
+  拿到 1128 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Ninja Van (lever)
@@ -15,7 +15,7 @@
   [失败] Medtronic (workday): HTTPError 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs
   [OK] EssilorLuxottica (smartrecruiters)
   [OK] Continental (smartrecruiters)
-  [OK] SHEIN (greenhouse)
+  [失败] SHEIN (greenhouse): HTTPError 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/shein/jobs?content=true
   [OK] GitLab (greenhouse)
   [失败] KLA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs
   [OK] Western Digital (smartrecruiters)
@@ -30,27 +30,27 @@
   [OK] Schaeffler (successfactors)
   [OK] Bayer (successfactors)
   [OK] ZF (successfactors)
-  拿到 2835 条
+  拿到 2823 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 565 / 3967 条符合关键词+地点
+过滤后 570 / 3951 条符合关键词+地点
 
-★ 新职位 27 条
-  · ENGINEERING MANAGER — RMR INTERNATIONAL PRIVATE LIMI
-  · Electrical Engineering Manager (ACMV) #10376 — ANRADUS PTE. LTD.
-  · Data Lake Delivery Manager (Contract) — PERSOL SINGAPORE PTE. LTD.
-  · Partnership Delivery Manager (12 month contract) — PERSOL SINGAPORE PTE. LTD.
-  · Technical Delivery Manager (Contract) — PERSOL SINGAPORE PTE. LTD.
-  · Technical Delivery Manager – Cloudera Big Data / Data Lake | — A-IT SOFTWARE SERVICES PTE LTD
-  · Project Manager (Semiconductor Gas & Chemical Systems) — SEARCH PERSONNEL PRIVATE LIMIT
-  · ENGINEERING SERVICES PROJECT MANAGER — RMR INTERNATIONAL PRIVATE LIMI
-  · PROJECT MANAGER — SEAQUEST MARINE ENGINEERING PT
-  · PROJECT MANAGER — CHAN LI ELECTRICAL ENGINEERING
-  · Project Manager — AMPOWER INTERNATIONAL ENTERPRI
-  · Project Manager - #1852 — JOBSTER PRIVATE LTD.
-  · Senior Project Manager — TRINITY HR SOLUTIONS PTE. LTD.
-  · PROJECT MANAGER — EARTH ARTS PTE LTD
-  · Project Manager - Transaction Banking — OPTIMUM SOLUTIONS (SINGAPORE) 
-  …另有 12 条
+★ 新职位 29 条
+  · SOFTWARE DEVELOPMENT MANAGER — RMR INTERNATIONAL PRIVATE LIMI
+  · SOFTWARE DEVELOPMENT MANAGER — RMR INTERNATIONAL PRIVATE LIMI
+  · *GOV* IT Project Manager — SCIENTEC CONSULTING PTE. LTD.
+  · Technical Project Manager, Enterprise Systems Support (Publi — WEBSPARKS PTE. LTD.
+  · Project Manager – VMware Cloud Foundation — CORNERSTONE WORKFORCE SOLUTION
+  · Project Manager — VIRTUSA SINGAPORE PRIVATE LIMI
+  · Project Manager — UNITECH E&C PTE. LTD.
+  · Project Manager — V3 CONSTRUCTION PTE. LTD.
+  · Project Manager #74461 — ANRADUS PTE. LTD.
+  · Project Manager #10068 — ANRADUS PTE. LTD.
+  · Project Manager — NB RESOURCES PTE. LTD.
+  · Project Manager — XUAN YU CONSTRUCTION PTE. LTD.
+  · Assistant Project Manager — SMM PTE. LTD.
+  · Project Manager — TOP SKY CONSTRUCTION PTE. LTD.
+  · Project Manager — TOP SKY CONSTRUCTION PTE. LTD.
+  …另有 14 条
 
 报告已生成: /home/runner/work/jobwatch_singapor/jobwatch_singapor/digest.html
