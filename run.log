@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1140 条
+  拿到 1118 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Ninja Van (lever)
@@ -12,7 +12,7 @@
   [失败] Micron (workday): HTTPError 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs
   [失败] GlobalFoundries (workday): HTTPError 429 Client Error: Too Many Requests for url: https://globalfoundries.wd1.myworkdayjobs.com/wday/cxs/globalfoundries/External/jobs
   [失败] Applied Materials (workday): HTTPError 429 Client Error: Too Many Requests for url: https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs
-  [OK] Medtronic (workday)
+  [失败] Medtronic (workday): HTTPError 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs
   [OK] EssilorLuxottica (smartrecruiters)
   [OK] Continental (smartrecruiters)
   [失败] SHEIN (greenhouse): HTTPError 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/shein/jobs?content=true
@@ -30,20 +30,18 @@
   [OK] Schaeffler (successfactors)
   [OK] Bayer (successfactors)
   [OK] ZF (successfactors)
-  拿到 2844 条
+  拿到 2814 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 559 / 3984 条符合关键词+地点
+过滤后 560 / 3932 条符合关键词+地点
 
-★ 新职位 9 条
-  · IT Project Manager — AURAXIS HUMAN RESOURCE SERVICE
-  · Senior Project Manager, Information Technology — NEDCOM SERVICES PTE. LTD.
-  · project Manager — PAN SIN ENGINEERING PTE LTD
-  · Project Manager — COENS ENERGY PTE. LTD.
-  · Project Manager (Banking, Changi) — PERSOL SINGAPORE PTE. LTD.
-  · Senior Project Manager — STREAM ENVIRONMENT (S) PTE. LT
-  · Project Manager — TALENT TRADER GROUP PTE. LTD.
-  · Assistant Project Manager — CHAN RONG FEN BUILDING CONSTRU
-  · Product Manager (Supplier Relationship Management I Business — EA RECRUITMENT PTE. LTD.
+★ 新职位 7 条
+  · Technical Project Manager III — JPMORGAN CHASE BANK, N.A.
+  · Project Manager (PMP / Government Sector) — SCIENTEC CONSULTING PTE. LTD.
+  · Project Manager (Wealth) — NOVEL SUNKRIS BUSINESS SOLUTIO
+  · Project Manager / Business Analyst — HELIUS TECHNOLOGIES PTE. LTD.
+  · Program Manager (Agency Contract) - PV — PERSOL SINGAPORE PTE. LTD.
+  · -NEW- 9 Months Program Manager (Foreign Bank) — AMBITION GROUP SINGAPORE PTE. 
+  · Product Manager (Government Project) — SCIENTEC CONSULTING PTE. LTD.
 
 报告已生成: /home/runner/work/jobwatch_singapor/jobwatch_singapor/digest.html
