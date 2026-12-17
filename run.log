@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1134 条
+  拿到 1110 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Ninja Van (lever)
@@ -33,24 +33,19 @@
   拿到 2804 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 567 / 3938 条符合关键词+地点
+过滤后 558 / 3914 条符合关键词+地点
 
-★ 新职位 22 条
+★ 新职位 11 条
   · Software development manager — LIQUID GROUP PTE. LTD.
-  · Technical Project / Program Manager — APPLIED MATERIALS SOUTH EAST A
-  · Senior Project Manager (IT Applications) — NSEARCH GLOBAL PTE. LTD.
-  · Project Manager — EXENTEC SINGAPORE PTE. LTD.
-  · Assistant / Project Manager — EMERSON ASIA PACIFIC PRIVATE L
-  · PROJECT MANAGER — KILOWATTS ENGINEERING AND CONS
-  · Project Manager — ACROMEC ENGINEERS PTE LTD
-  · PROJECT MANAGER — ENVIPURE PTE. LTD.
-  · Assistant Project Manager (APM) — KILOWATTS ENGINEERING AND CONS
-  · Project Manager — H P CONSTRUCTION & ENGINEERING
-  · Plumbing Project Manager — K & J ENGINEERING PTE. LTD.
-  · Controls Project Manager (BMS) #75699 — ANRADUS PTE. LTD.
-  · Project Manager (Plumbing & Sanitary) #10269 — ANRADUS PTE. LTD.
-  · Senior Product Manager — LUXOFT INFORMATION TECHNOLOGY 
-  · Product Manager (Supplier Relationship Management I Electron — EA RECRUITMENT PTE. LTD.
-  …另有 7 条
+  · Project Manager-Application Services — EXCELTECH COMPUTERS PTE. LTD.
+  · Project Manager — OPTIMUM SOLUTIONS (SINGAPORE) 
+  · Project Manager (Traffic Management) — DCI CONSULTANTS PRIVATE LIMITE
+  · Project Manager (LTA Project AM208 - Cycling Path & Commuter — CHC CONSTRUCTION PTE. LTD.
+  · Project Manager — T-STAR (PTE. LTD.)
+  · Project Manager (HDB & Residential Projects) | Up to $7,500  — HRNET VENTURES PTE. LTD.
+  · Project Manager (Landscape) — CONSIS GROUP PTE. LTD.
+  · Product Manager — ALLEGIS GROUP SINGAPORE PRIVAT
+  · Product Owner (Wealth Management) — PERCEPT SOLUTIONS PTE. LTD.
+  · Senior Engineering Manager, GitLab Delivery — GitLab
 
 报告已生成: /home/runner/work/jobwatch_singapor/jobwatch_singapor/digest.html
