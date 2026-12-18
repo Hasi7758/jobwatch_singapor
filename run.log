@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1110 条
+  拿到 1107 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Ninja Van (lever)
@@ -21,7 +21,9 @@
   [OK] Western Digital (smartrecruiters)
   [OK] Carl Zeiss (lever)
   [失败] Rolls-Royce (workday): HTTPError 429 Client Error: Too Many Requests for url: https://rollsroyce.wd3.myworkdayjobs.com/wday/cxs/rollsroyce/Professional/jobs
+  [Phenom:AMD] ConnectTimeout
   [OK] AMD (phenom)
+  [Phenom:Keysight] ConnectTimeout
   [OK] Keysight (phenom)
   [OK] ST Engineering (successfactors)
   [OK] HOYA (oracle)
@@ -30,22 +32,27 @@
   [OK] Schaeffler (successfactors)
   [OK] Bayer (successfactors)
   [OK] ZF (successfactors)
-  拿到 2804 条
+  拿到 2617 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 558 / 3914 条符合关键词+地点
+过滤后 563 / 3724 条符合关键词+地点
 
-★ 新职位 11 条
-  · Software development manager — LIQUID GROUP PTE. LTD.
-  · Project Manager-Application Services — EXCELTECH COMPUTERS PTE. LTD.
-  · Project Manager — OPTIMUM SOLUTIONS (SINGAPORE) 
-  · Project Manager (Traffic Management) — DCI CONSULTANTS PRIVATE LIMITE
-  · Project Manager (LTA Project AM208 - Cycling Path & Commuter — CHC CONSTRUCTION PTE. LTD.
-  · Project Manager — T-STAR (PTE. LTD.)
-  · Project Manager (HDB & Residential Projects) | Up to $7,500  — HRNET VENTURES PTE. LTD.
-  · Project Manager (Landscape) — CONSIS GROUP PTE. LTD.
-  · Product Manager — ALLEGIS GROUP SINGAPORE PRIVAT
-  · Product Owner (Wealth Management) — PERCEPT SOLUTIONS PTE. LTD.
-  · Senior Engineering Manager, GitLab Delivery — GitLab
+★ 新职位 20 条
+  · Electrical Engineering Manager (ACMV) #10376 — ANRADUS PTE. LTD.
+  · Senior / NPI Manager — ULTRA CLEAN ASIA PACIFIC PTE. 
+  · Technical Project Manager — CADENZA SOLUTIONS PTE. LTD.
+  · Technical Project Manager - Cloud Migration & Application Mo — VALEXAI PTE. LTD.
+  · GenAI Project Manager / Business Analyst (1-Year Renewable C — EVOLUTION RECRUITMENT SOLUTION
+  · Project Manager — KIM TECHNOLOGY & SYSTEMS ENGIN
+  · Project Manager — LPB TALENT SOLUTION PTE. LTD.
+  · Project Manager — APAX SOLUTIONS PTE. LTD.
+  · Project Manager Consultant 2026 Clean - KT — DCI CONSULTANTS PRIVATE LIMITE
+  · Project Manager — HARMONY NEW GREEN CONSTRUCTION
+  · Assistant Project Manager #10608 — ANRADUS PTE. LTD.
+  · Senior Project Manager — K.B.C. ENGINEERING (PTE. LTD.)
+  · Project Manager — NAKANO SINGAPORE (PTE) LTD
+  · Project Manager (Specialist) – Underground Utility Works — RB ENGINEERING PTE. LTD.
+  · Project Manager (Interior Fit-out) — FALCON INCORPORATION PTE. LTD.
+  …另有 5 条
 
 报告已生成: /home/runner/work/jobwatch_singapor/jobwatch_singapor/digest.html
