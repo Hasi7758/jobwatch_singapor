@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1076 条
+  拿到 1091 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Ninja Van (lever)
@@ -20,7 +20,7 @@
   [失败] KLA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs
   [OK] Western Digital (smartrecruiters)
   [OK] Carl Zeiss (lever)
-  [失败] Rolls-Royce (workday): HTTPError 429 Client Error: Too Many Requests for url: https://rollsroyce.wd3.myworkdayjobs.com/wday/cxs/rollsroyce/Professional/jobs
+  [OK] Rolls-Royce (workday)
   [Phenom:AMD] ConnectTimeout
   [OK] AMD (phenom)
   [Phenom:Keysight] ConnectTimeout
@@ -32,16 +32,27 @@
   [OK] Schaeffler (successfactors)
   [OK] Bayer (successfactors)
   [OK] ZF (successfactors)
-  拿到 2624 条
+  拿到 2657 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 561 / 3700 条符合关键词+地点
+过滤后 568 / 3748 条符合关键词+地点
 
-★ 新职位 5 条
-  · Engineering Project Manager — METHA8 PTE. LTD.
-  · Project Manager (Project Management / Screening System) — EA RECRUITMENT PTE. LTD.
-  · Senior Engineer / Assistant Project Manager — WINMAX INTEGRATED PTE. LTD.
-  · Assistant/ Project Manager (Building Projects/ Construction) — INTUIT RECRUITMENT PTE. LTD.
-  · Product Manager - Industrial Power Supplies — WAGO ELECTRONIC PTE LTD
+★ 新职位 16 条
+  · Cybersecurity Engineering Manager (IT/ Central/ Attractive B — CAREERALLY PTE. LTD.
+  · IT Project Manager – Systems & Infrastructure (Permanent) — TALENTSIS PTE. LTD.
+  · Senior IT Project Manager (Networking, Data Centre) — BASIL TECHNOLOGIES PTE. LTD.
+  · Senior Project Manager (Semiconductor / Life Sciences) | Cha — NEXBRIDGE RECRUITMENT PTE. LTD
+  · Project Manager — EXPO AV PTE. LTD.
+  · Deputy Project Manager — CTCI SINGAPORE PTE. LTD.
+  · Project Manager — MAL-SIN ENGINEERING PTE LTD
+  · Project Manager — ADDCEL ENGINEERING PTE. LTD.
+  · PROJECT MANAGER — QXY RESOURCES PTE. LTD.
+  · Project Manager | Lead HDB & Residential Developments | Up t — HRNET VENTURES PTE. LTD.
+  · Product Manager — GAIN CITY BEST-ELECTRIC PTE LT
+  · Product Manager (Supplier Relationship Management I Electron — EA RECRUITMENT PTE. LTD.
+  · Software Engineering Manager II — Grab
+  · Principal Product Manager, AI Software Factory — GitLab
+  · Staff Product Manager, Secrets Manager — GitLab
+  …另有 1 条
 
 报告已生成: /home/runner/work/jobwatch_singapor/jobwatch_singapor/digest.html
