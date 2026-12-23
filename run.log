@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1091 条
+  拿到 1114 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Ninja Van (lever)
@@ -20,7 +20,7 @@
   [失败] KLA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs
   [OK] Western Digital (smartrecruiters)
   [OK] Carl Zeiss (lever)
-  [OK] Rolls-Royce (workday)
+  [失败] Rolls-Royce (workday): HTTPError 429 Client Error: Too Many Requests for url: https://rollsroyce.wd3.myworkdayjobs.com/wday/cxs/rollsroyce/Professional/jobs
   [Phenom:AMD] ConnectTimeout
   [OK] AMD (phenom)
   [Phenom:Keysight] ConnectTimeout
@@ -32,27 +32,27 @@
   [OK] Schaeffler (successfactors)
   [OK] Bayer (successfactors)
   [OK] ZF (successfactors)
-  拿到 2657 条
+  拿到 2601 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 568 / 3748 条符合关键词+地点
+过滤后 570 / 3715 条符合关键词+地点
 
-★ 新职位 16 条
-  · Cybersecurity Engineering Manager (IT/ Central/ Attractive B — CAREERALLY PTE. LTD.
-  · IT Project Manager – Systems & Infrastructure (Permanent) — TALENTSIS PTE. LTD.
-  · Senior IT Project Manager (Networking, Data Centre) — BASIL TECHNOLOGIES PTE. LTD.
-  · Senior Project Manager (Semiconductor / Life Sciences) | Cha — NEXBRIDGE RECRUITMENT PTE. LTD
-  · Project Manager — EXPO AV PTE. LTD.
-  · Deputy Project Manager — CTCI SINGAPORE PTE. LTD.
-  · Project Manager — MAL-SIN ENGINEERING PTE LTD
-  · Project Manager — ADDCEL ENGINEERING PTE. LTD.
-  · PROJECT MANAGER — QXY RESOURCES PTE. LTD.
-  · Project Manager | Lead HDB & Residential Developments | Up t — HRNET VENTURES PTE. LTD.
-  · Product Manager — GAIN CITY BEST-ELECTRIC PTE LT
-  · Product Manager (Supplier Relationship Management I Electron — EA RECRUITMENT PTE. LTD.
-  · Software Engineering Manager II — Grab
-  · Principal Product Manager, AI Software Factory — GitLab
-  · Staff Product Manager, Secrets Manager — GitLab
-  …另有 1 条
+★ 新职位 18 条
+  · Senior Engineering Manager ｜ A1 Main Con ｜ Up to $12k ｜ 9755 — THE SUPREME HR ADVISORY PTE. L
+  · Technical Delivery Manager — PERSOL SINGAPORE PTE. LTD.
+  · IT Programme Delivery Lead — HELIUS TECHNOLOGIES PTE. LTD.
+  · Urgent!!! Technical Project Manager (MarTech, SaaS, ERP, Clo — TRUST RECRUIT PTE. LTD.
+  · Technical Project Manager (MarTech & Cloud Integration) — TRUST RECRUIT PTE. LTD.
+  · Cybersecurity Technical Project Manager (Network Security) — CAPGEMINI SINGAPORE  PTE. LTD.
+  · Project Manager — PM ASIA PROJECT SERVICES PTE. 
+  · Project Manager — XPRESS RECRUITMENT PTE. LTD.
+  · Project Manager — B H S KINETIC PTE. LTD.
+  · Project Manager — APTIFY PTE. LTD.
+  · Controls Project Manager (BMS) #75699 — ANRADUS PTE. LTD.
+  · DEPUTY/ ASSISTANT PROJECT MANAGER — LUM CHANG BUILDERS PTE. LTD.
+  · Project Manager (Plumbing & Sanitary) #10269 — ANRADUS PTE. LTD.
+  · Program Manager (Prime Banking) — A-IT SOFTWARE SERVICES PTE LTD
+  · Product Manager (Digital & AI Products) — NSEARCH GLOBAL PTE. LTD.
+  …另有 3 条
 
 报告已生成: /home/runner/work/jobwatch_singapor/jobwatch_singapor/digest.html
