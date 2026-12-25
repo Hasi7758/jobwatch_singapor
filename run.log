@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1104 条
+  拿到 1074 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Ninja Van (lever)
@@ -32,25 +32,21 @@
   [OK] Schaeffler (successfactors)
   [OK] Bayer (successfactors)
   [OK] ZF (successfactors)
-  拿到 2605 条
+  拿到 2607 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 559 / 3709 条符合关键词+地点
+过滤后 550 / 3681 条符合关键词+地点
 
-★ 新职位 14 条
-  · EIT Engineering Manager / Assistant Manager (Offshore & Mari — GOLDTECH RESOURCES PTE LTD
-  · Application / Technology Delivery Manager — OPTIMUM SOLUTIONS (SINGAPORE) 
-  · Project Manager - IT Consulting firm — MICHAEL PAGE (PERSONNEL) PTE. 
-  · Assistant Project Manager #10608 — ANRADUS PTE. LTD.
-  · Project Manager — S M SYSTEMS PTE LTD
-  · Project Manager — THIAM BUILDING CONSTRUCTION PT
-  · PROJECT MANAGER — HIN LEE CONTRACTOR TRADING PTE
-  · Senior Project Manager — YU GYO ENGINEERING & TRADING P
-  · Senior Project Manager (DSC/JH) — ST ENGINEERING INFO-SECURITY P
-  · IT Product Manager - #1921 — JOBSTER PRIVATE LTD.
+★ 新职位 10 条
+  · Electrical Engineering Manager (ACMV) #10376 — ANRADUS PTE. LTD.
+  · Application Development Manager (Appian BPM, Oracle, JBoss A — EXASOFT PTE. LTD.
+  · Application Development Manager (Appian BPM, Oracle, JBoss A — EXASOFT PTE. LTD.
+  · Application/Technology Delivery Manager — ENCORA TECHNOLOGIES PTE. LTD.
+  · Technical Project Manager - AML — DIGITAL BUSINESS PEOPLE PTE. L
+  · PROJECT MANAGER — SAMSUNG C&T CORPORATION
+  · Project Manager (East) — CPG FACILITIES MANAGEMENT PTE 
+  · Manager/Senior Manager, Product Owner (Job Matching) (DX1) — Skills and Workforce Developme
   · Snr Product Manager – Unsecured Loans (12 Month Contract, Ba — PERSOL SINGAPORE PTE. LTD.
-  · Product Manager (Supplier Relationship Management I Electron — EA RECRUITMENT PTE. LTD.
-  · Senior / Product Manager (ACRA) — GovTech Singapore
-  · Engineering Manager, Trigger and Catalogue — GitLab
+  · Manager / Senior Manager, Digital Platform Optimisation (Pro — Skills and Workforce Developme
 
 报告已生成: /home/runner/work/jobwatch_singapor/jobwatch_singapor/digest.html
