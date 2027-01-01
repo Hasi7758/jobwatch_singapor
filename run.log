@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1014 条
+  拿到 989 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Ninja Van (lever)
@@ -32,20 +32,24 @@
   [OK] Schaeffler (successfactors)
   [OK] Bayer (successfactors)
   [OK] ZF (successfactors)
-  拿到 2598 条
+  拿到 2591 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 519 / 3612 条符合关键词+地点
+过滤后 513 / 3580 条符合关键词+地点
 
-★ 新职位 9 条
-  · Electrical Engineering Manager (ACMV) #10376 — ANRADUS PTE. LTD.
-  · Assistant Project Manager #10608 — ANRADUS PTE. LTD.
-  · Project Manager — HWA CHENG DEVELOPMENT PTE. LTD
-  · Assistant Project Manager — KWAN YONG CONSTRUCTION PTE LTD
-  · Project Manager — KWAN YONG CONSTRUCTION PTE LTD
-  · Project Manager — WEE POH CONSTRUCTION CO. (PTE.
-  · Deputy Project Manager — WEE POH CONSTRUCTION CO. (PTE.
-  · Assistant Project Manager (NRP) — RAYMOND CONSTRUCTION PTE LTD
-  · Senior Project Manager | HDB & Residential Developments | Up — HRNET VENTURES PTE. LTD.
+★ 新职位 13 条
+  · Process Engineering Manager #NKC — RECRUIT EXPRESS PTE LTD
+  · IT PROJECT MANAGER — RANDSTAD PTE. LIMITED
+  · IT Project Manager — THE EDGE CONTRACTING SERVICES 
+  · IT Infrastructure Project Manager — OPENSOURCE TECHNOLOGIES PTE. L
+  · IT Infrastructure Project Manager — OPENSOURCE PTE. LTD.
+  · IT Project Manager (AWS Cloud & Middleware) — EXCELTECH COMPUTERS PTE. LTD.
+  · Project Manager — FIVE FOUR FOXTROT PRIVATE LIMI
+  · Assistant Project Manager — ENGIE RCS PTE. LTD.
+  · Project Manager (Transaction Banking) — SCIENTE INTERNATIONAL PTE. LTD
+  · Assistant Project Manager — SING YIET CIVIL ENGINEERING CO
+  · Project Manager — SING YIET CIVIL ENGINEERING CO
+  · PROJECT MANAGER [HDB  Project] — UNITED ELITE CONSTRUCTION PTE.
+  · Project Manager (Financial Serving | Banking Office Fit-Out) — STRATEGIC STAFFING SOLUTIONS I
 
 报告已生成: /home/runner/work/jobwatch_singapor/jobwatch_singapor/digest.html
